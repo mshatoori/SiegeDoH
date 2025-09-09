@@ -1,3 +1,4 @@
 httpx~=0.13
 dnspython
 contextvars
+h11>=0.16.0 # not directly required, pinned by Snyk to avoid a vulnerability
